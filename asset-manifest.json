@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bookmyshow/static/css/main.b0162888.css",
+    "main.js": "/bookmyshow/static/js/main.be149bfb.js",
+    "index.html": "/bookmyshow/index.html",
+    "main.b0162888.css.map": "/bookmyshow/static/css/main.b0162888.css.map",
+    "main.be149bfb.js.map": "/bookmyshow/static/js/main.be149bfb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b0162888.css",
+    "static/js/main.be149bfb.js"
+  ]
+}
