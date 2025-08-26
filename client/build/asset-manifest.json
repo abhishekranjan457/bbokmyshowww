@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bbokmyshowww/static/css/main.b0162888.css",
+    "main.js": "/bbokmyshowww/static/js/main.be149bfb.js",
+    "index.html": "/bbokmyshowww/index.html",
+    "main.b0162888.css.map": "/bbokmyshowww/static/css/main.b0162888.css.map",
+    "main.be149bfb.js.map": "/bbokmyshowww/static/js/main.be149bfb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b0162888.css",
+    "static/js/main.be149bfb.js"
+  ]
+}
